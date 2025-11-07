@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script Object</title>
+</head>
+<body>
+    <script>
+
+        //object
+        let gender="Male";
+        const person={
+            name:"Abir",
+            age:"25",
+            height:"5.6",
+            personGender:gender  
+        }
+        document.write("The given object is: " + JSON.stringify(person) + "<br>");
+
+        //array
+        const color = ["Brown","Red","Blue","Pink","Yeollow"];
+        document.write("The given array is:"+"<br>"+ color[0] +"<br>"+ color[2] +"<br>"+ color[4]);
+
+        //data type
+        let date = new Date()
+        document.write("Today date and time is:"+ date +"<br>");
+
+        console.log(typeof date);
+        console.log(typeof gender);
+
+        //if else statment
+        let result;
+        let age=10;
+        if(age>=18){
+            result="Qualified for Marriage";
+        }else{
+            result="Not-Qualified for Marriage";
+        }
+        document.write(result + "<br>");
+
+        let p=50;
+        let q="50";
+        let compare;
+        if(p===q){
+            compare="P and Q are same in both ways";
+        }else{
+            compare="P and Q are not same in both ways";
+        }
+        document.write(compare + "<br>"); 
+        if(p==q){
+            compare="P and Q are same in both ways";
+        }else{
+            compare="P and Q are not same in both ways";
+        }
+        document.write(compare + "<br>");
+        
+        //arrithmetic operator
+        let x=20;
+        let y=30;
+        let z=x+y;
+        z++;
+        z--;
+        z--;
+        document.write(z + "<br>");
+    </script>
+
+    //while loop
+    <div id="output"></div>
+    <script type="text/javascript">
+        let output=document.getElementById("output");
+        var count=0;
+        output.innerHTML="Starting Loop <br>";
+        while(count<20){
+            output.innerHTML += "Current Count:"+ count +" <br>";
+            count++;
+        }
+        output.innerHTML +="Loop Stoped <br>";
+    </script>
+    
+    
+    //do while loop
+    <div id="out"></div>
+    <script type="text/javascript">
+        let out=document.getElementById("out");
+        var count=16;
+        out.innerHTML="Starting Loop <br>";
+        //while(count<10){
+            //output.innerHTML += "Current Count:"+ count +" <br>";
+            //count++;
+        // }
+        do{
+            out.innerHTML +="Current Count :" + count +"<br>";
+            count ++;
+
+        }while(count<20)
+        out.innerHTML +="Loop Stoped <br>";
+    </script>
+
+    //for loop
+    <div id="outa"></div>
+    <script type="text/javascript">
+        let outa=document.getElementById("outa");
+        //var count=16;
+        outa.innerHTML="Starting Loop <br>";
+        //while(count<10){
+            //output.innerHTML += "Current Count:"+ count +" <br>";
+            //count++;
+        // }
+        //do{
+           // outa.innerHTML +="Current Count :" + count +"<br>";
+            //count ++;
+
+        //}while(count<20)
+        for(let count=0;count<10;count++){
+            if(count==3){
+                continue;
+                //skip rest of the loop body
+            }
+            if(count==7){
+                break;
+                //break of the loop completly
+            }
+            outa.innerHTML +="Current Count :" + count +"<br>";
+        }
+        outa.innerHTML +="Loop Stoped <br>";
+    </script>
+
+    <p id="object"></p>
+    <script>
+        //const myBook={
+            //title:"perl",
+            //author:"Abir",
+           // pages:55,
+       // };
+       var myBook=new Object()
+       myBook.title="Perl";
+       myBook.author="Abir";
+        document.getElementById("object").innerHTML="Book Name is:" + myBook.title + "<br>"+ "Book Author is:"+ myBook.author+"<br>";
+    </script>
+</body>
+</html>

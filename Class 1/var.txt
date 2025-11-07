@@ -1,0 +1,11 @@
+not allowed:
+1abf
+abc xyz
+$dfm
+a$fg
+
+allowed:
+abc1
+_abc
+abc_xyz
+abc_
